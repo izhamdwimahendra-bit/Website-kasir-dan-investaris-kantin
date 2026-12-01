@@ -254,15 +254,15 @@ Taruh screenshot di folder `docs/` lalu sesuaikan nama file di bawah ini.
 
 | Login | Kasir |
 |---|---|
-| ![Login](docs/login.png) | ![Kasir](docs/kasir.png) |
+| ![Login](docs/Login.png) | ![Kasir](docs/Kasir.png) |
 
 | Dashboard Owner | Barang |
 |---|---|
-| ![Dashboard](docs/dashboard.png) | ![Barang](docs/barang.png) |
+| ![Dashboard](docs/Dashboard.png) | ![Barang](docs/Barang.png) |
 
 | Riwayat Transaksi | Diskon |
 |---|---|
-| ![Riwayat](docs/riwayat.png) | ![Diskon](docs/diskon.png) |
+| ![Riwayat](docs/Riwayat.png) | ![Diskon](docs/Diskon.png) |
 
 ---
 
