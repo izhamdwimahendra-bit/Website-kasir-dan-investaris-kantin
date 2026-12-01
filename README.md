@@ -281,4 +281,4 @@ Taruh screenshot di folder `docs/` lalu sesuaikan nama file di bawah ini.
 
 ## 👨‍💻 Pembuat
 
-Dibuat oleh **Izham Dwi Mahendra** sebagai project Sistem Kasir dan Inventaris Kantin Sekolah.
+Dibuat oleh **Izham Dwi Mahendra** dari kelas XI PPLG 2 sebagai project Sistem Kasir dan Inventaris Kantin Sekolah.
