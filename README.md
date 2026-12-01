@@ -43,8 +43,8 @@ Gunakan akun demo berikut untuk mencoba semua fitur:
 
 | Role | Username | Password | Bisa mengakses |
 |---|---|---|---|
-| 👑 **Owner** | `owner_demo` | `owner123` | Dashboard, Barang, Kategori, Diskon, Riwayat Transaksi, Profil |
-| 🧾 **Kasir** | `kasir_demo` | `kasir123` | Halaman Kasir (transaksi), Profil |
+| 👑 **Owner** | `Mahend` | `owner123` | Dashboard, Barang, Kategori, Diskon, Riwayat Transaksi, Profil |
+| 🧾 **Kasir** | `Izham` | `kasir123` | Halaman Kasir (transaksi), Profil |
 
 > ⚠️ Akun di atas **khusus untuk demo**. Jangan memasukkan data penting, dan jangan pakai password yang sama untuk akun lain.
 > Mau akun sendiri? Klik **Daftar** di halaman login. Akun baru otomatis menjadi **kasir**.
