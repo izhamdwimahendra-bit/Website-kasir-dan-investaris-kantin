@@ -254,7 +254,7 @@ Taruh screenshot di folder `docs/` lalu sesuaikan nama file di bawah ini.
 
 | Login | Kasir |
 |---|---|
-| ![Login](assets/img/Login.png) | ![Kasir](assets/img/Kasir.png) |
+| ![Login](assets/img/Login.png) | ![Kasir](assets/img/Kasi.png) |
 
 | Dashboard Owner | Barang |
 |---|---|
