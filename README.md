@@ -279,4 +279,4 @@ erDiagram
 
 ## 👨‍💻 Pembuat
 
-Dibuat oleh **Izham Dwi Mahendra** dari kelas XI PPLG 2 sebagai project Sistem Kasir dan Inventaris Kantin Sekolah.
+Dibuat oleh **Izham Dwi Mahendra** dari kelas **XI PPLG 2** sebagai project Sistem Kasir dan Inventaris Kantin Sekolah.
